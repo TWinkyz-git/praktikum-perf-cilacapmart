@@ -311,7 +311,7 @@ p("2. Apache JMeter, k6, dan Gradle dipasang di D:\\tools (folder tanpa spasi). 
 p("3. Rencana uji memuat elemen yang sama seperti modul (Thread Group, HTTP Request Defaults, HTTP "
   "Header Manager, CSV Data Set Config, Uniform Random Timer, tiga sampler, Response Assertion, dan View "
   "Results Tree nonaktif), tetapi berkas rencana.jmx ditulis sebagai XML dan dibuka di GUI JMeter untuk "
-  "diperiksa (Gambar 5.9), bukan diklik satu per satu dari menu.")
+  "diperiksa (Gambar 5.22), bukan diklik satu per satu dari menu.")
 p("4. Kiwi TCMS tidak dipakai karena prosedur 4.2 tidak memuat satu pun langkah yang memerlukannya; "
   "pencatatan test case, rencana, dan hasil dilakukan langsung di repositori GitHub.")
 p("5. Angka hasil berbeda dari contoh pada modul (misalnya modul menyebut error 1,85% pada 60 pengguna, "

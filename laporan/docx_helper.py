@@ -9,6 +9,7 @@ IMG = r"D:\praktikum\cilacapmart-target\laporan\img"
 OUT = r"D:\praktikum\cilacapmart-target\laporan\Laporan Praktikum 7 - Muhammad Raihan Dwi Handika.docx"
 REPO = "https://github.com/TWinkyz-git/praktikum-perf-cilacapmart"
 OUT2 = r"D:\praktikum\cilacapmart-target\laporan\Laporan Praktikum 7 - Muhammad Raihan Dwi Handika (revisi).docx"
+OUT3 = r"D:\praktikum\cilacapmart-target\laporan\Laporan Praktikum 7 - Muhammad Raihan Dwi Handika (revisi 2).docx"
 
 doc = Document()
 st = doc.styles["Normal"]
