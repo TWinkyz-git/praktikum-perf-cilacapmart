@@ -8,6 +8,7 @@ from docx.enum.table import WD_TABLE_ALIGNMENT
 IMG = r"D:\praktikum\cilacapmart-target\laporan\img"
 OUT = r"D:\praktikum\cilacapmart-target\laporan\Laporan Praktikum 7 - Muhammad Raihan Dwi Handika.docx"
 REPO = "https://github.com/TWinkyz-git/praktikum-perf-cilacapmart"
+OUT2 = r"D:\praktikum\cilacapmart-target\laporan\Laporan Praktikum 7 - Muhammad Raihan Dwi Handika (revisi).docx"
 
 doc = Document()
 st = doc.styles["Normal"]
@@ -81,3 +82,29 @@ def figure(name, caption, width=6.0):
     cap.alignment = WD_ALIGN_PARAGRAPH.CENTER
     run = cap.add_run(caption)
     run.italic, run.font.size = True, Pt(9)
+
+
+def slot(caption, petunjuk, height_cm=6.0):
+    """Kotak kosong untuk ditempeli screenshot sendiri, plus keterangan gambar."""
+    t = doc.add_table(rows=1, cols=1)
+    t.style = "Table Grid"
+    t.alignment = WD_TABLE_ALIGNMENT.CENTER
+    cell = t.rows[0].cells[0]
+    cell.width = Inches(6.0)
+    cell.text = ""
+    par = cell.paragraphs[0]
+    par.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    run = par.add_run("[ TEMPEL SCREENSHOT DI SINI ]")
+    run.bold = True
+    run.font.size = Pt(10)
+    note = cell.add_paragraph()
+    note.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    r2 = note.add_run(petunjuk)
+    r2.italic, r2.font.size = True, Pt(9)
+    for _ in range(int(height_cm * 2)):
+        cell.add_paragraph()
+    cap = doc.add_paragraph()
+    cap.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    rc = cap.add_run(caption)
+    rc.italic, rc.font.size = True, Pt(9)
+    return t
